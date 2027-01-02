@@ -1,5 +1,5 @@
-const C='jlpt-v2';
-const ASSETS=['./','index.html','manifest.json','assets/japango-icon.svg'];
+const C='jlpt-v3';
+const ASSETS=['./','index.html','manifest.json','assets/japango-icon.svg','assets/apple-touch-icon.png','assets/japango-512.png'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)));

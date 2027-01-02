@@ -26,7 +26,7 @@
 - [ ] Япон ханз, хирагана, катакана болон Монгол кирилл зөв харагдах
 - [ ] iPhone Safari дээр Add to Home Screen хийхэд Japango-ийн PNG icon зөв харагдах
 - [ ] Android Chrome дээр PWA icon болон нэр зөв харагдах
-- [ ] Manifest-ийн 512×512 PNG icon болон SVG icon ачаалагдах
+- [ ] Manifest-ийн 192×192, 512×512 PNG болон SVG icon-ууд ачаалагдах
 - [ ] Offline үед өмнө cache-д орсон апп болон icon-ууд нээгдэх
 - [ ] Шинэ хувилбарын cache хуучин файлыг буруу ашиглахгүй
 

@@ -1,0 +1,32 @@
+{
+  "name": "Japango — Япон хэлний сургалт",
+  "short_name": "Japango",
+  "description": "Монгол хэлээр япон хэл, ханз, үг болон 敬語 сурах апп.",
+  "lang": "mn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eef1f6",
+  "theme_color": "#24488f",
+  "icons": [
+    {
+      "src": "assets/japango-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/japango-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/japango-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
